@@ -86,7 +86,7 @@ jspm_packages/
 
 # Gatsby files
 .cache/
-public
+# public (commented out - we need this for Vite static assets)
 
 # Storybook build outputs
 .out
